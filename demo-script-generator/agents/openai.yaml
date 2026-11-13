@@ -1,0 +1,4 @@
+interface:
+  display_name: "Demo Script Generator"
+  short_description: "Turn chat history and source data into demo runbooks"
+  default_prompt: "Use $demo-script-generator to turn this conversation and its source files into a linear demo runbook with copy-ready prompts and evidence-backed expected results, delivered as matching Markdown and PDF files."
